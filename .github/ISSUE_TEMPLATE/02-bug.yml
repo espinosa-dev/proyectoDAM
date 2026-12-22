@@ -1,0 +1,37 @@
+name: Error o incidencia
+description: Reportar un fallo de la aplicación.
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: Descripción del error
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Pasos para reproducirlo
+      placeholder: |
+        1. Abrir la aplicación.
+        2. Realizar la acción.
+        3. Observar el error.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Resultado esperado
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Resultado obtenido
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Entorno y versión
+      placeholder: Sistema operativo, dispositivo y versión.
+  - type: textarea
+    attributes:
+      label: Capturas y registros de error
+      description: No incluir credenciales ni datos personales.

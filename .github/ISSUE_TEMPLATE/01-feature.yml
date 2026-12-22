@@ -1,0 +1,32 @@
+name: Nueva funcionalidad
+description: Proponer o desarrollar una funcionalidad.
+title: "[FEATURE] "
+labels: ["feature"]
+body:
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción
+      placeholder: ¿Qué funcionalidad debemos implementar?
+    validations:
+      required: true
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      placeholder: ¿Qué problema resuelve?
+    validations:
+      required: true
+  - type: textarea
+    id: requisitos
+    attributes:
+      label: Requisitos y criterios de aceptación
+      placeholder: |
+        - [ ] Requisito 1
+        - [ ] Requisito 2
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Dependencias y recursos
+      description: Issues relacionadas, diseños o documentación.

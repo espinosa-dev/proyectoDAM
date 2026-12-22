@@ -1,0 +1,35 @@
+name: Tarea técnica o documentación
+description: Registrar trabajos internos del proyecto.
+title: "[TASK] "
+labels: ["task"]
+body:
+  - type: textarea
+    attributes:
+      label: Descripción de la tarea
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Categoría
+      options:
+        - Documentación
+        - Refactorización
+        - Testing
+        - Seguridad
+        - Configuración
+        - Mantenimiento
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Checklist de trabajo
+      placeholder: |
+        - [ ] Paso 1
+        - [ ] Paso 2
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Criterios de finalización
+    validations:
+      required: true
